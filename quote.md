@@ -1,1 +1,1 @@
-> "Doubt is an uncomfortable condition, but certainty is a ridiculous one." — Voltaire
+> "Life belongs to the living, and he who lives must be prepared for changes." — Johann Wolfgang von Goethe
