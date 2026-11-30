@@ -1,1 +1,1 @@
-> "Life belongs to the living, and he who lives must be prepared for changes." — Johann Wolfgang von Goethe
+> "When you are totally at peace with yourself, nothing can shake you." — Deepam Chaterjee
