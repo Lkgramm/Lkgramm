@@ -1,1 +1,1 @@
-> "When you are totally at peace with yourself, nothing can shake you." — Deepam Chaterjee
+> "Fear not the path of Truth for the lack of People walking on it." — Robert F. Kennedy
