@@ -1,1 +1,1 @@
-> "Fear not the path of Truth for the lack of People walking on it." — Robert F. Kennedy
+> "If I love myself I love you. If I love you I love myself." — Rumi
