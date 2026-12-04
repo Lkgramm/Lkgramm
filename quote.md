@@ -1,1 +1,1 @@
-> "If I love myself I love you. If I love you I love myself." — Rumi
+> "Never argue with ignorance. It only leads to frustration." — Unknown
