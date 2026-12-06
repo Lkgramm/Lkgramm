@@ -1,1 +1,1 @@
-> "It's not how much we give but how much love we put into giving." — Mother Teresa
+> "The less you talk about your shame, the more of it you have." — Mark Manson
