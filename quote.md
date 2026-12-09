@@ -1,1 +1,1 @@
-> "It only takes a split second to smile and forget, yet to someone that needed it, it can last a lifetime." — Steve Maraboli
+> "Of all men's miseries the bitterest is this: to know so much and to have control over nothing." — Herodotus
