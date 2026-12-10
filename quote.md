@@ -1,1 +1,1 @@
-> "Of all men's miseries the bitterest is this: to know so much and to have control over nothing." — Herodotus
+> "The more we have the less we own." — Meister Eckhart
