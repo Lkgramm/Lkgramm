@@ -1,1 +1,1 @@
-> "The more we have the less we own." — Meister Eckhart
+> "I know not all that may be coming, but be it what it will, I'll go to it laughing." — Herman Melville
