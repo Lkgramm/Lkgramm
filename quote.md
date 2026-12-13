@@ -1,1 +1,1 @@
-> "Nothing is more creative...nor destructive...than a brilliant mind with a purpose." — Dan Brown
+> "Optimism is the one quality more associated with success and happiness than any other." — Brian Tracy
