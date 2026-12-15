@@ -1,1 +1,1 @@
-> "Optimism is the one quality more associated with success and happiness than any other." — Brian Tracy
+> "Do one thing every day that scares you." — Eleanor Roosevelt
