@@ -1,1 +1,1 @@
-> "If you truly expect something to be difficult, it will be." — Peter A. Cohen
+> "Happiness is a choice, not a result. Nothing will make you happy until you choose to be happy." — Ralph Marston
