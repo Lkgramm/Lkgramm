@@ -1,1 +1,1 @@
-> "Do one thing every day that scares you." — Eleanor Roosevelt
+> "If you truly expect something to be difficult, it will be." — Peter A. Cohen
