@@ -1,1 +1,1 @@
-> "Happiness is a choice, not a result. Nothing will make you happy until you choose to be happy." — Ralph Marston
+> "An inch of time is an inch of gold but you can't buy that inch of time with an inch of gold." — Chinese Proverb
