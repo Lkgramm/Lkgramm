@@ -1,1 +1,1 @@
-> "An inch of time is an inch of gold but you can't buy that inch of time with an inch of gold." — Chinese Proverb
+> "If you do not go within, you go without." — Neale Donald Walsch
