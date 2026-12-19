@@ -1,1 +1,1 @@
-> "If you do not go within, you go without." — Neale Donald Walsch
+> "If someone betrays you once, it's their fault; if they betray you twice, it's your fault." — Eleanor Roosevelt
