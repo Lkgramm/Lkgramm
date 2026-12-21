@@ -1,1 +1,1 @@
-> "Chase your passion, not your pension." — Denis Waitley
+> "If you have only one smile in you give it to the people you love." — Maya Angelou
