@@ -1,1 +1,1 @@
-> "If you have only one smile in you give it to the people you love." — Maya Angelou
+> "In matters of style, swim with the current; in matters of principle, stand like a rock." — Thomas Jefferson
