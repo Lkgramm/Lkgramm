@@ -1,1 +1,1 @@
-> "In matters of style, swim with the current; in matters of principle, stand like a rock." — Thomas Jefferson
+> "We will now discuss in a little more detail the Struggle for Existence." — Charles Darwin
