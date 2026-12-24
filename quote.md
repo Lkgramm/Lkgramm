@@ -1,1 +1,1 @@
-> "We will now discuss in a little more detail the Struggle for Existence." — Charles Darwin
+> "The only way to do great work is to love what you do." — Colin R. Davis
