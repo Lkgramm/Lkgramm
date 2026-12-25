@@ -1,1 +1,1 @@
-> "The only way to do great work is to love what you do." — Colin R. Davis
+> "We must not sit down and wait for miracles. Up and be going!" — John Eliot
