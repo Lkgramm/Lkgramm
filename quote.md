@@ -1,1 +1,1 @@
-> "We must not sit down and wait for miracles. Up and be going!" — John Eliot
+> "Before you can see the Light, you have to deal with the darkness." — Dan Millman
