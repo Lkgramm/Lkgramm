@@ -1,1 +1,1 @@
-> "Before you can see the Light, you have to deal with the darkness." — Dan Millman
+> "People tend to complicate their own lives, as if living weren't already complicated enough." — Carlos Ruiz Zafon
