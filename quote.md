@@ -1,1 +1,1 @@
-> "People tend to complicate their own lives, as if living weren't already complicated enough." — Carlos Ruiz Zafon
+> "Decide what your truth is. Then live it." — Kamal Ravikant
