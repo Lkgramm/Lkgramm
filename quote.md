@@ -1,1 +1,1 @@
-> "Decide what your truth is. Then live it." — Kamal Ravikant
+> "If I can pay the bills, I'm happy." — Morgan Wootten
