@@ -1,1 +1,1 @@
-> "Before preparing to improve the world, first look around your own home three times." — Chinese Proverb
+> "We are always complaining that our days are few, and acting as though there would be no end of them." — Seneca
